@@ -15,7 +15,6 @@ Desenvolvedor focado em **automação com IA**, **integrações com WhatsApp e M
 - **[integrai](https://github.com/Ckistian-dev/integrai)** — Plataforma web IntegraAI (Python + frontend).
 - **[prospect.ai](https://github.com/Ckistian-dev/prospect.ai)** — Plataforma web de prospecção comercial.
 - **[planeja-ai](https://github.com/Ckistian-dev/planeja-ai)** — Assistente de tarefas e planejamento via WhatsApp/Evolution API em Python (Docker).
-- **[webhook-whatsapp](https://github.com/Ckistian-dev/webhook-whatsapp)** — Webhook FastAPI em Python integrado à API do Gemini.
 
 ### Engenharia Civil & Visualizadores 3D BIM
 - **[visualizador-3d-predio39](https://github.com/Ckistian-dev/visualizador-3d-predio39)** — Visualizador 3D BIM interativo de esquadrias (Prédio 39) — [acessar online](https://ckistian-dev.github.io/visualizador-3d-predio39/).
@@ -27,7 +26,7 @@ Desenvolvedor focado em **automação com IA**, **integrações com WhatsApp e M
 ### Aplicações Web & Ferramentas
 - **[ckistian-programando-solucoes](https://github.com/Ckistian-dev/ckistian-programando-solucoes)** — Site institucional e portfólio (React + Vite + Tailwind CSS).
 - **[digital-forme](https://github.com/Ckistian-dev/digital-forme)** — Landing page CJS Soluções para automação com IA e WhatsApp.
-- **[Na-Tela-Da-Fome](https://github.com/Ckistian-dev/Na-Tela-Da-Fome)** · **[CardapioDigital](https://github.com/Ckistian-dev/CardapioDigital)** · **[Ruach](https://github.com/Ckistian-dev/Ruach)** — Aplicações web de cardápio digital e delivery.
+- **[Na-Tela-Da-Fome](https://github.com/Ckistian-dev/Na-Tela-Da-Fome)** · **[CardapioDigital](https://github.com/Ckistian-dev/CardapioDigital)** — Aplicações web de cardápio digital e delivery.
 - **[gerador-de-questoes](https://github.com/Ckistian-dev/gerador-de-questoes)** — Gerador de questões com IA usando a API do Google Gemini.
 - **[gerador-recibos](https://github.com/Ckistian-dev/gerador-recibos)** — Gerador de recibos web.
 
