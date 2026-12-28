@@ -1,51 +1,46 @@
-# Bem-vindo ao meu GitHub!
+# Olá, eu sou Cristian Gabriel Kist
 
-Este é o meu repositório no GitHub, onde você encontrará projetos que refletem meu interesse em sistemas, com foco na linguagem Python.
-Sinta-se à vontade para explorar, contribuir ou sugerir melhorias.
+Desenvolvedor focado em **automação com IA**, **integrações com WhatsApp e MCP (Model Context Protocol)**, **sistemas web** e **ferramentas técnicas para engenharia civil (incluindo visualizadores 3D BIM)**.
 
-## Sobre Mim
+- Soluções digitais e automação sob **CJS Soluções / Ckistian Programando Soluções**
+- Contato: **crisgkist@gmail.com**
 
-- 👋 Meu nome é Cristian Gabriel Kist, aspirante a desenvolvedor.
-- 🌱 Atualmente trabalho na Talatto Painéis, desenvolvendo automações web e trabalhando com banco de dados.
-- 💬 Estou sempre aberto para colaborar em projetos interessantes e aprender mais.
-- 📫 Você pode me contatar via email: crisgkist@gmail.com.
+---
 
-## Projetos Principais
+## Projetos em Destaque
 
-- **Captação de Visualizações no Marketplace**:
+### IA, MCP & Automação de WhatsApp
+- **[whatsapp-mcp-skill](https://github.com/Ckistian-dev/whatsapp-mcp-skill)** — Plugin e skill MCP personalizados para controle do WhatsApp (bridge Go com `whatsmeow` + servidor MCP Python + edição de mensagens/contatos, QR Code ao vivo e webhook).
+- **[atend.ai](https://github.com/Ckistian-dev/atend.ai)** — Plataforma web de atendimento automatizado (Python + frontend).
+- **[integrai](https://github.com/Ckistian-dev/integrai)** — Plataforma web IntegraAI (Python + frontend).
+- **[prospect.ai](https://github.com/Ckistian-dev/prospect.ai)** — Plataforma web de prospecção comercial.
+- **[planeja-ai](https://github.com/Ckistian-dev/planeja-ai)** — Assistente de tarefas e planejamento via WhatsApp/Evolution API em Python (Docker).
+- **[webhook-whatsapp](https://github.com/Ckistian-dev/webhook-whatsapp)** — Webhook FastAPI em Python integrado à API do Gemini.
 
-Este projeto realiza a automação do processo de login em contas do Facebook, acessa o Facebook Marketplace e captura a quantidade de visualizações de publicações. Os dados capturados são armazenados em uma planilha do Google Sheets automaticamente. A maior dificuldade encontrada foi no processo de captar os dados das visualizações, por conta da similiaridade dos códigos do site facebook, dificultando encontrar dados específicos.
+### Engenharia Civil & Visualizadores 3D BIM
+- **[visualizador-3d-predio39](https://github.com/Ckistian-dev/visualizador-3d-predio39)** — Visualizador 3D BIM interativo de esquadrias (Prédio 39) — [acessar online](https://ckistian-dev.github.io/visualizador-3d-predio39/).
+- **[visualizador-3d-predio50](https://github.com/Ckistian-dev/visualizador-3d-predio50)** — Visualizador 3D BIM interativo de serralheria (Prédio 50) — [acessar online](https://ckistian-dev.github.io/visualizador-3d-predio50/).
+- **[visualizador-3d-predio52](https://github.com/Ckistian-dev/visualizador-3d-predio52)** — Visualizador 3D BIM interativo de esquadrias (Prédio 52) — [acessar online](https://ckistian-dev.github.io/visualizador-3d-predio52/).
+- **[cotagem_armaduras](https://github.com/Ckistian-dev/cotagem_armaduras)** — Dashboard comparativo interativo de orçamentos de aço e armaduras.
+- **[or-amento](https://github.com/Ckistian-dev/or-amento)** — Planilha comparativa interativa de orçamentos de fundação.
 
-https://youtu.be/95tHRO_FZ20
+### Aplicações Web & Ferramentas
+- **[ckistian-programando-solucoes](https://github.com/Ckistian-dev/ckistian-programando-solucoes)** — Site institucional e portfólio (React + Vite + Tailwind CSS).
+- **[digital-forme](https://github.com/Ckistian-dev/digital-forme)** — Landing page CJS Soluções para automação com IA e WhatsApp.
+- **[Na-Tela-Da-Fome](https://github.com/Ckistian-dev/Na-Tela-Da-Fome)** · **[CardapioDigital](https://github.com/Ckistian-dev/CardapioDigital)** · **[Ruach](https://github.com/Ckistian-dev/Ruach)** — Aplicações web de cardápio digital e delivery.
+- **[gerador-de-questoes](https://github.com/Ckistian-dev/gerador-de-questoes)** — Gerador de questões com IA usando a API do Google Gemini.
+- **[gerador-recibos](https://github.com/Ckistian-dev/gerador-recibos)** — Gerador de recibos web.
 
-https://github.com/Ckistian-dev/Ckistian-dev/blob/main/Publicacoes_Facebook.py
+---
 
-- **Captação de Relatórios**:
+## Principais Tecnologias
 
-Nesse projeto, através de automação web, faço o download de dois relatórios em dois sistemas diferentes, que posteriormente são importados no google planilhas. Houve bastante dificuldade em integrar python com o google planilhas, por isso optei por dividir o processo em dois. Toda a parte da automação para captar os relatórios está em python, já para importar esses relatórios utilizei o apps script do próprio google planilhas. Para iniciar a parte da importação, utilizei os acionadores do próprio apps script.
+`Python` · `Go` · `JavaScript` · `React` · `Vite` · `Tailwind CSS` · `FastAPI` · `SQLite` · `MCP` · `Docker` · `HTML/CSS`
 
-https://youtu.be/BnvEjdgUhJ4
+---
 
-https://github.com/Ckistian-dev/Ckistian-dev/blob/main/CaptarRelatórios.py
+## Automações Anteriores (scripts neste repositório)
 
-https://github.com/Ckistian-dev/Ckistian-dev/blob/main/CaptarRelatórios.js
-
-- **Gerador de Orçamentos**:
-
-Nesse projeto, a função gera um orçamento automatizado no Google Planilhas com base em dados de duas abas: `Orçamento` e `Dados`. O cálculo considera o valor de frete, perdas, e descontos por quantidade, além de permitir a inclusão de brindes. O processo envolve a busca de informações sobre os produtos, o cálculo da quantidade de peças necessárias com base em dimensões fornecidas, e a aplicação de descontos automáticos quando o cliente compra em grandes quantidades. Além disso, o código calcula o valor total, adiciona o frete e oferece opções de parcelamento ou desconto para pagamento via Pix. O resultado final é exibido em uma célula específica da planilha, facilitando a visualização e o compartilhamento do orçamento.
-
-https://docs.google.com/spreadsheets/d/1DpKVd2aVaYWnP0Yo4pl2kJd9H4N3VvGzA163Brr9brM/edit?usp=sharing
-
-https://github.com/Ckistian-dev/Ckistian-dev/blob/main/GerarOrçamento.js
-
-## Como Contribuir
-
-Contribuições são bem-vindas! Para contribuir com meus projetos:
-
-1. Fork o repositório.
-2. Crie uma nova branch (`git checkout -b minha-feature`).
-3. Faça suas modificações e commit (`git commit -m 'Adiciona minha nova feature'`).
-4. Envie um pull request.
-   
-
-Sinta-se à vontade para explorar meu perfil e acompanhar meu trabalho. Feedbacks e sugestões são sempre bem-vindos!
+- **Captação de Visualizações no Marketplace** — Automação em Python para coletar visualizações do Facebook Marketplace e registrar no Google Sheets ([código](./Publicacoes_Facebook.py) · [vídeo](https://youtu.be/95tHRO_FZ20)).
+- **Captação de Relatórios** — Download automatizado em Python com importação no Google Sheets via Apps Script ([Python](./CaptarRelatórios.py) · [Apps Script](./CaptarRelatórios.js) · [vídeo](https://youtu.be/BnvEjdgUhJ4)).
+- **Gerador de Orçamentos** — Automação em Google Apps Script para cálculo de peças, frete, descontos e pagamento via Pix ([código](./GerarOrçamento.js) · [planilha](https://docs.google.com/spreadsheets/d/1DpKVd2aVaYWnP0Yo4pl2kJd9H4N3VvGzA163Brr9brM/edit?usp=sharing)).
